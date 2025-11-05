@@ -1,0 +1,11 @@
+{
+  "name": "wasm",
+  "private": true,
+  "keywords": [],
+  "scripts": {
+    "build": "node scripts/build.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.18.3"
+}
