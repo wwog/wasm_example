@@ -45,8 +45,13 @@ wasm/
 └─ examples/     # Vite 示例
 ```
 
-## 注意
-- 不支持发布指令（publish）。
+## 可扩展
+> 但你可以轻松在 xtask 中加入：
+
+    - 自动生成 package.json
+    - 调用 wasm-opt, wasm-snip, minify
+    - 一键 npm 发布
+    - 文件校验 / CI hook
 
 ## License
 ISC
